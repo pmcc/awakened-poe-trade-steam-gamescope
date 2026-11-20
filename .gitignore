@@ -22,3 +22,6 @@ yarn-error.log*
 
 # Electron-builder output
 /dist_electron
+
+# AppImage extracted by build/apprun-patch.test.mjs
+squashfs-root/
